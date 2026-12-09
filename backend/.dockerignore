@@ -1,0 +1,10 @@
+.env
+__pycache__
+*.py[cod]
+db.sqlite3
+media
+collected_static
+.pytest_cache
+.ruff_cache
+venv
+.venv
